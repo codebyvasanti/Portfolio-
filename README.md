@@ -1,2 +1,15 @@
-# Portfolio-
-A responsive personal portfolio for Vasanti S featuring Home, About, Projects, and Contact pages. Built with HTML5, CSS, and JavaScript, it showcases her AI/ML education, skills, projects, and social links. The accessible, SEO-friendly design follows semantic and WCAG guidelines and includes direct GitHub project links.
+# Personal Portfolio Website
+
+A responsive personal portfolio website built using HTML5, CSS3, and JavaScript to showcase my academic background, technical skills, projects, and professional interests.
+
+The website features dedicated Home, About, Projects, and Contact sections, with a clean, user-friendly interface and responsive design. It follows modern semantic HTML5 practices, accessibility standards (WCAG), and SEO best practices to ensure a structured and accessible browsing experience.
+
+Key Features:
+- Responsive and user-friendly design
+- Semantic HTML5 structure
+- Accessible navigation and content
+- Dedicated project showcase with GitHub links
+- About and education sections
+- Contact and social media links
+
+Technologies Used: HTML5, CSS3, JavaScript
