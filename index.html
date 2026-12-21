@@ -8,7 +8,6 @@
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#1F1F1F">
   <link rel="canonical" href="https://example.com/index.html">
-
   <meta property="og:title" content="Vasanti S | Computer Science, AI &amp; ML Portfolio">
   <meta property="og:description" content="Explore Vasanti S's background, education, and software projects.">
   <meta property="og:type" content="website">
@@ -16,7 +15,9 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Vasanti S | Portfolio">
   <meta name="twitter:description" content="Computer Science, AI &amp; ML student portfolio by Vasanti S.">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">
   {
@@ -41,7 +42,7 @@
   }
   </script>
 </head>
-<body>
+<body class="desktop-page">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <header class="site-header">
@@ -58,57 +59,250 @@
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="projects.html" class="nav-link">Projects</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="#about" class="nav-link" data-window-link="about">About</a></li>
+          <li><a href="#works" class="nav-link" data-window-link="works">Projects</a></li>
+          <li><a href="#skills" class="nav-link" data-window-link="skills">Skills</a></li>
+          <li><a href="#contact" class="nav-link" data-window-link="contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="section" aria-labelledby="hero-heading">
-      <div class="container hero-grid">
-        <div>
-          <p class="hero-eyebrow">Portfolio</p>
-          <h1 id="hero-heading">Vasanti S</h1>
-          <p class="hero-role">Student (2nd Year) | Computer Science &amp; Engineering (AI &amp; ML)</p>
-          <p class="hero-tagline">&ldquo;I believe we can learn new things every day.&rdquo;</p>
-          <p class="hero-location">Location: Chennai, Tamil Nadu, India</p>
-          <div class="button-group">
-            <a href="projects.html" class="btn btn-primary">View Projects <span aria-hidden="true">&rarr;</span></a>
-            <a href="contact.html" class="btn btn-secondary">Contact Me <span aria-hidden="true">&#9993;</span></a>
-          </div>
-        </div>
+  <main id="main-content" class="desktop-main">
+    <section class="desktop" aria-label="Portfolio desktop">
+      <div class="desktop-icons" aria-label="Desktop folders">
+        <button class="desktop-icon desktop-icon--profile" type="button" data-open-window="about">
+          <svg class="folder-icon" viewBox="0 0 88 68" aria-hidden="true" focusable="false">
+            <path d="M7 10a5 5 0 0 1 5-5h22l8 9h34a5 5 0 0 1 5 5v39a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5z" fill="#edc94d" stroke="#d3a92d" stroke-width="1.5"/>
+            <path d="M4 20a5 5 0 0 1 5-5h70a5 5 0 0 1 5 5v37a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="#f7d96c" stroke="#d3a92d" stroke-width="1.5"/>
+          </svg>
+          <span>profile</span>
+        </button>
+        <button class="desktop-icon desktop-icon--works" type="button" data-open-window="works">
+          <svg class="folder-icon" viewBox="0 0 88 68" aria-hidden="true" focusable="false">
+            <path d="M7 10a5 5 0 0 1 5-5h22l8 9h34a5 5 0 0 1 5 5v39a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5z" fill="#edc94d" stroke="#d3a92d" stroke-width="1.5"/>
+            <path d="M4 20a5 5 0 0 1 5-5h70a5 5 0 0 1 5 5v37a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="#f7d96c" stroke="#d3a92d" stroke-width="1.5"/>
+          </svg>
+          <span>works</span>
+        </button>
+        <button class="desktop-icon desktop-icon--skills" type="button" data-open-window="skills">
+          <svg class="folder-icon" viewBox="0 0 88 68" aria-hidden="true" focusable="false">
+            <path d="M7 10a5 5 0 0 1 5-5h22l8 9h34a5 5 0 0 1 5 5v39a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5z" fill="#edc94d" stroke="#d3a92d" stroke-width="1.5"/>
+            <path d="M4 20a5 5 0 0 1 5-5h70a5 5 0 0 1 5 5v37a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="#f7d96c" stroke="#d3a92d" stroke-width="1.5"/>
+          </svg>
+          <span>skills</span>
+        </button>
+        <button class="desktop-icon desktop-icon--contact" type="button" data-open-window="contact">
+          <svg class="folder-icon" viewBox="0 0 88 68" aria-hidden="true" focusable="false">
+            <path d="M7 10a5 5 0 0 1 5-5h22l8 9h34a5 5 0 0 1 5 5v39a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5z" fill="#edc94d" stroke="#d3a92d" stroke-width="1.5"/>
+            <path d="M4 20a5 5 0 0 1 5-5h70a5 5 0 0 1 5 5v37a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="#f7d96c" stroke="#d3a92d" stroke-width="1.5"/>
+          </svg>
+          <span>contact</span>
+        </button>
+        <a class="desktop-icon desktop-icon--resume" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open resume PDF in a new tab">
+          <svg class="folder-icon" viewBox="0 0 88 68" aria-hidden="true" focusable="false">
+            <path d="M7 10a5 5 0 0 1 5-5h22l8 9h34a5 5 0 0 1 5 5v39a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5z" fill="#edc94d" stroke="#d3a92d" stroke-width="1.5"/>
+            <path d="M4 20a5 5 0 0 1 5-5h70a5 5 0 0 1 5 5v37a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="#f7d96c" stroke="#d3a92d" stroke-width="1.5"/>
+          </svg>
+          <span>resume</span>
+        </a>
       </div>
-    </section>
 
-    <section class="section" aria-labelledby="currently-heading">
-      <div class="container">
-        <aside class="currently-box" aria-labelledby="currently-heading">
-          <h2 id="currently-heading">Currently</h2>
-          <p>Pursuing B.Tech in Computer Science and Engineering (AI &amp; ML) at SRM Institute of Science and Technology. Exploring Artificial Intelligence, Blockchain, and Software Development while building projects that solve real-world problems.</p>
-        </aside>
+      <div class="desktop-center">
+        <article class="explorer-window hero-window" aria-label="Portfolio home window">
+          <div class="window-titlebar">
+            <span class="window-path">C:\VASANTI\portfolio</span>
+            <button type="button" class="window-close" data-main-close aria-label="Minimize portfolio window">&times;</button>
+          </div>
+          <div class="hero-window-content">
+            <div class="portrait-placeholder">
+              <img src="assets/profile.jpg" alt="Profile photo of Vasanti S">
+              <span class="portrait-fallback">Profile photo placeholder - add your photo here</span>
+            </div>
+            <div class="hero-copy">
+              <p class="hero-greeting">hi! i'm</p>
+              <h1>Vasanti S</h1>
+              <p class="hero-role">I'M AN ENGINEERING STUDENT!</p>
+              <p class="hero-quote">&ldquo;I believe I wouldn&rsquo;t have it any other way.&rdquo;</p>
+            </div>
+          </div>
+        </article>
+        <button type="button" class="restore-window" data-main-restore hidden>Open portfolio window</button>
       </div>
+
     </section>
   </main>
 
+  <div class="window-layer" data-window-layer="about" hidden>
+    <section class="explorer-window content-window" role="dialog" aria-modal="true" aria-labelledby="about-window-title" tabindex="-1">
+      <div class="window-titlebar">
+        <h2 class="window-path" id="about-window-title">C:\VASANTI\profile</h2>
+        <button type="button" class="window-close" data-close-window aria-label="Close profile window">&times;</button>
+      </div>
+      <div class="window-content profile-window-content">
+        <div class="profile-window-summary">
+          <img class="profile-window-photo" src="assets/profile.jpg" alt="Portrait of Vasanti S">
+          <div class="profile-window-bio">
+            <h3 class="profile-window-name">Vasanti S</h3>
+            <p>I am Vasanti S, a second-year B.Tech student pursuing Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning at SRM Institute of Science and Technology, Chennai. Passionate about continuous learning and problem-solving, I aim to build practical, user-centric software solutions. My academic interests include AI, Machine Learning, Data Structures and Algorithms, and Object-Oriented Programming. I am also exploring the intersection of AI and Blockchain. I enjoy developing projects that address real-world challenges, particularly in infrastructure monitoring, logistics, and healthcare accessibility. Beyond technology, I have interests in creative writing, photography, journaling, and storytelling.</p>
+          </div>
+        </div>
+        <section class="profile-window-education" aria-labelledby="profile-education-heading">
+          <h3 id="profile-education-heading">Education</h3>
+          <div class="education-table">
+            <div class="education-row"><h3>College</h3><p>SRM Institute of Science and Technology, Chennai, Tamil Nadu.</p></div>
+            <div class="education-row"><h3>Degree</h3><p>B.Tech in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning.</p></div>
+            <div class="education-row"><h3>School</h3><p>Chettinad Vidyashram, Chennai, Tamil Nadu.</p></div>
+          </div>
+        </section>
+        <section class="profile-details" aria-labelledby="profile-experience-heading">
+          <h3 id="profile-experience-heading">Experience</h3>
+          <ol>
+            <li><strong>Web Development Intern, Thiranex EduTech LLP (Remote):</strong> Selected for a project-based internship under industry mentorship, working on practical web development tasks.</li>
+            <li><strong>Development Team Member, Hack and Seek Hackathon, SRM CodeKrafters:</strong> Part of the development team for the hackathon conducted by SRM CodeKrafters.</li>
+            <li><strong>XOXO:</strong> Building an all-girls community in Chennai.</li>
+            <li><strong>Content Head, SRM Sports Club:</strong> Leads the club&rsquo;s content team and oversees event coverage and social media.</li>
+            <li><strong>Content Lead, SRM CodeKrafters:</strong> Leads content creation and planning for the CodeKrafters community.</li>
+          </ol>
+        </section>
+        <section class="profile-details" aria-labelledby="profile-hackathons-heading">
+          <h3 id="profile-hackathons-heading">Hackathons Attended</h3>
+          <ol>
+            <li>Ideathon (1st Place Winner)</li>
+            <li>Blind Stack Hackathon</li>
+            <li>V-Medathon</li>
+            <li>Colosseum Hackathon</li>
+            <li>NXTGEN Hackathon</li>
+          </ol>
+        </section>
+      </div>
+    </section>
+  </div>
+
+  <div class="window-layer" data-window-layer="works" hidden>
+    <section class="explorer-window content-window" role="dialog" aria-modal="true" aria-labelledby="works-window-title" tabindex="-1">
+      <div class="window-titlebar">
+        <h2 class="window-path" id="works-window-title">C:\VASANTI\works</h2>
+        <button type="button" class="window-close" data-close-window aria-label="Close works window">&times;</button>
+      </div>
+      <div class="window-content">
+        <nav class="window-shortcuts" aria-label="Open another folder">
+          <span>FOLDERS</span>
+          <button type="button" data-open-window="about">profile</button>
+          <button type="button" data-open-window="skills">skills</button>
+          <button type="button" data-open-window="contact">contact</button>
+        </nav>
+        <p class="window-kicker">Selected software, artificial intelligence, and web accessibility projects.</p>
+        <div class="window-project-grid">
+          <article class="window-project-card">
+            <img src="images/horizon.svg" alt="Diagram of Horizon SRE AI monitoring logs, metrics, and automated recovery actions" width="640" height="360">
+            <h3>Horizon: SRE AI</h3>
+            <p>An AI-driven system monitors infrastructure, detects failures, and chooses recovery actions.</p>
+            <ul class="tag-list"><li class="tag-item">AI/ML</li><li class="tag-item">Log analysis</li><li class="tag-item">System monitoring</li><li class="tag-item">Cloud infrastructure</li></ul>
+            <a href="https://github.com/codebyvasanti/Horizon---sre-ai" target="_blank" rel="noopener noreferrer">View project: Horizon</a>
+          </article>
+          <article class="window-project-card">
+            <img src="images/rainroute.svg" alt="Illustration of RainRoute rainfall delay prediction map and delivery analytics dashboard" width="640" height="360" loading="lazy">
+            <h3>RainRoute</h3>
+            <p>Predicts rainfall delivery delays and suggests smarter routes to reduce travel time and fuel use.</p>
+            <ul class="tag-list"><li class="tag-item">Real-time weather data</li><li class="tag-item">Interactive maps</li><li class="tag-item">Analytics dashboard</li></ul>
+            <a href="https://github.com/codebyvasanti/rainroute" target="_blank" rel="noopener noreferrer">View project: RainRoute</a>
+          </article>
+          <article class="window-project-card">
+            <img src="images/rivora.svg" alt="Illustration of Rivora multilingual hospital directory and nearest hospital search interface" width="640" height="360" loading="lazy">
+            <h3>Rivora</h3>
+            <p>A multilingual, low-bandwidth breast cancer information and nearby hospital directory.</p>
+            <ul class="tag-list"><li class="tag-item">Web development</li><li class="tag-item">Multilingual content</li><li class="tag-item">Low-bandwidth optimization</li><li class="tag-item">Location-based hospital search</li></ul>
+            <a href="https://github.com/codebyvasanti" target="_blank" rel="noopener noreferrer">View project: Rivora</a>
+          </article>
+        </div>
+        <div class="tool-row" aria-label="Tools and technologies">
+          <span class="tool-row-label">TOOLS</span>
+          <span class="tool-item"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2.2 17 6v8l-7 3.8L3 14V6zm0 2.1L5 7v6l5 2.7 5-2.7V7z"/><path d="M8 7.5h4v1.7h-2v1.6h2v1.7H8z"/></svg>Python</span>
+          <span class="tool-item"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 1.8a8.3 8.3 0 0 0-2.6 16.2c.4.1.6-.2.6-.4v-1.5c-2.4.5-2.9-1-2.9-1-.4-1-.9-1.2-.9-1.2-.8-.5.1-.5.1-.5.9.1 1.3.9 1.3.9.8 1.3 2 1 2.5.7.1-.6.3-1 .6-1.2-1.9-.2-3.9-.9-3.9-4.1 0-.9.3-1.6.9-2.2-.1-.2-.4-1.1.1-2.2 0 0 .7-.2 2.3.9a8 8 0 0 1 4.2 0c1.6-1.1 2.3-.9 2.3-.9.5 1.1.2 2 .1 2.2.6.6.9 1.3.9 2.2 0 3.2-2 3.9-3.9 4.1.3.3.6.8.6 1.5v2.2c0 .3.2.5.6.4A8.3 8.3 0 0 0 10 1.8Z"/></svg>GitHub</span>
+          <span class="tool-item"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m12.2 2 5.3 2v12l-5.3 2-9-7.2v-1.6zm-.1 2.2-6.5 5.8 6.5 5.8 3.2-1.2V5.4z"/><path d="m5.4 7.3 3.8 2.8-3.8 2.6-1.2-1.5 1.9-1.2-1.9-1.3z"/></svg>VS Code</span>
+          <span class="tool-item"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="6" cy="7" r="1.2"/><circle cx="13.8" cy="6.5" r="1.2"/><circle cx="10" cy="13.8" r="1.2"/><path d="m7 7.6 2.2 4.9m1.9.1 2.1-5.1m-5.8-.5 5.2-.4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>AI/ML</span>
+          <span class="tool-item"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.8 10h14.4M10 2.5a12 12 0 0 1 0 15M10 2.5a12 12 0 0 0 0 15" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Web</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="window-layer" data-window-layer="skills" hidden>
+    <section class="explorer-window content-window skills-window" role="dialog" aria-modal="true" aria-labelledby="skills-window-title" tabindex="-1">
+      <div class="window-titlebar">
+        <h2 class="window-path" id="skills-window-title">C:\VASANTI\skills</h2>
+        <button type="button" class="window-close" data-close-window aria-label="Close skills window">&times;</button>
+      </div>
+      <div class="skills-window-accent" aria-hidden="true"></div>
+      <div class="window-content">
+        <h3 class="skills-window-heading">SKILLS</h3>
+        <div class="skills-window-grid">
+          <section>
+            <h4>PROGRAMMING LANGUAGES</h4>
+            <ul><li>C</li><li>C++</li><li>Python</li><li>Java</li><li>JavaScript</li></ul>
+          </section>
+          <section>
+            <h4>CONCEPTS</h4>
+            <ul><li>Object-Oriented Programming (OOP)</li><li>Data Structures and Algorithms (DSA)</li><li>Computer Organization and Architecture</li></ul>
+          </section>
+          <section>
+            <h4>WEB</h4>
+            <ul><li>HTML5</li><li>CSS</li></ul>
+          </section>
+          <section>
+            <h4>TOOLS</h4>
+            <ul><li>VS Code</li><li>Antigravity</li><li>AutoCAD</li></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="window-layer" data-window-layer="contact" hidden>
+    <section class="explorer-window content-window contact-window" role="dialog" aria-modal="true" aria-labelledby="contact-window-title" tabindex="-1">
+      <div class="window-titlebar">
+        <h2 class="window-path" id="contact-window-title">C:\VASANTI\contact</h2>
+        <button type="button" class="window-close" data-close-window aria-label="Close contact window">&times;</button>
+      </div>
+      <div class="window-content">
+        <nav class="window-shortcuts" aria-label="Open another folder">
+          <span>FOLDERS</span>
+          <button type="button" data-open-window="about">profile</button>
+          <button type="button" data-open-window="works">works</button>
+          <button type="button" data-open-window="skills">skills</button>
+        </nav>
+        <h3>Contact</h3>
+        <p>Want to connect, collaborate, or share feedback? Send a message below.</p>
+        <p>Messages are used only to reply to you and are not shared. This demo form does not send data yet.</p>
+        <div class="contact-details">
+          <h4>Direct contact</h4>
+          <p>Email: <a href="mailto:vasantipawar.63@gmail.com">vasantipawar.63@gmail.com</a></p>
+          <p>Location: Chennai, Tamil Nadu, India</p>
+        </div>
+        <h4>Profiles</h4>
+        <div class="social-buttons">
+          <a class="social-button" href="https://www.linkedin.com/in/vasanti-s-02694637b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.2 3.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6ZM3.7 9h3v11h-3zm5.1 0h2.9v1.5h.1A3.2 3.2 0 0 1 14.7 8c3.1 0 3.7 2 3.7 4.7V20h-3v-6.5c0-1.6 0-3-1.9-3s-2.2 1.5-2.2 2.9V20h-3z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="social-button" href="https://github.com/codebyvasanti" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.1v3.1c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+        <p class="contact-form-note">For a message form, visit the <a href="contact.html">standalone contact page</a>.</p>
+      </div>
+    </section>
+  </div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy">&copy; <time datetime="2026">2026</time> Vasanti S. Chennai, Tamil Nadu, India.</p>
-      <nav aria-label="Footer">
-        <ul class="footer-nav-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="https://www.linkedin.com/in/vasanti-s-02694637b" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-          <li><a href="https://github.com/codebyvasanti" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        </ul>
-      </nav>
+      <p class="footer-copy">Chennai, Tamil Nadu, India.</p>
     </div>
   </footer>
 
   <script src="js/main.js" defer></script>
+  <script src="js/desktop.js" defer></script>
 </body>
 </html>
