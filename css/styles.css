@@ -193,6 +193,11 @@ svg {
   height: auto;
 }
 
+.profile-avatar {
+  object-position: center center;
+  image-rendering: pixelated;
+}
+
 /* Typography */
 h1,
 h2,
