@@ -1,12 +1,70 @@
 /**
  * Minimal vanilla JavaScript for Vasanti S portfolio.
- * Scope: mobile navigation toggle, Escape-to-close, and contact form validation only.
+ * Scope: color theme, mobile navigation, and contact form validation.
  */
 
 (function () {
   "use strict";
 
   document.documentElement.classList.add("has-js");
+
+  var themeButton = document.getElementById("theme-toggle");
+  var themeStorageKey = "vasanti-portfolio-theme";
+  var themePreference;
+  var hasSavedTheme = false;
+  var systemThemeQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+  try {
+    var savedTheme = window.localStorage.getItem(themeStorageKey);
+    if (savedTheme === "light" || savedTheme === "dark") {
+      themePreference = savedTheme;
+      hasSavedTheme = true;
+    }
+  } catch (error) {
+    console.warn("Unable to read the saved color theme preference.", error);
+  }
+
+  function applyTheme(theme) {
+    var isDark = theme === "dark";
+    document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+
+    if (themeButton) {
+      var label = isDark ? "Switch to light theme" : "Switch to dark theme";
+      themeButton.setAttribute("aria-pressed", String(isDark));
+      themeButton.setAttribute("aria-label", label);
+      themeButton.setAttribute("title", label);
+    }
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeColorMeta && document.body) {
+      themeColorMeta.setAttribute("content", window.getComputedStyle(document.body).backgroundColor);
+    }
+  }
+
+  applyTheme(themePreference || (systemThemeQuery && systemThemeQuery.matches ? "dark" : "light"));
+
+  if (themeButton) {
+    themeButton.addEventListener("click", function () {
+      var nextTheme = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      themePreference = nextTheme;
+      hasSavedTheme = true;
+      applyTheme(nextTheme);
+
+      try {
+        window.localStorage.setItem(themeStorageKey, nextTheme);
+      } catch (error) {
+        console.warn("Unable to save the color theme preference.", error);
+      }
+    });
+  }
+
+  if (systemThemeQuery && systemThemeQuery.addEventListener) {
+    systemThemeQuery.addEventListener("change", function (event) {
+      if (!hasSavedTheme) {
+        applyTheme(event.matches ? "dark" : "light");
+      }
+    });
+  }
 
   /* ------------------------------------------------------------------------
      1. Mobile Navigation Toggle & Escape-to-Close
